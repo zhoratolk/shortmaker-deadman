@@ -1,7 +1,7 @@
 {
-  "status": "down",
-  "changed_at": 1795919605,
-  "keepalive": 1795919605,
+  "status": "ok",
+  "changed_at": 1796080612,
+  "keepalive": 1796080612,
   "announced": true,
   "blind": 0,
   "blind_told": false,
